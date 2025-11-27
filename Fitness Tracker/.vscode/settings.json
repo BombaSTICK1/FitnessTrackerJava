@@ -1,0 +1,16 @@
+{
+  "java.project.referencedLibraries": [
+    "lib/**/*.jar",
+    "d:\\javafx\\javafx-sdk-22.0.2\\lib\\javafx.base.jar",
+    "d:\\javafx\\javafx-sdk-22.0.2\\lib\\javafx.controls.jar",
+    "d:\\javafx\\javafx-sdk-22.0.2\\lib\\javafx.fxml.jar",
+    "d:\\javafx\\javafx-sdk-22.0.2\\lib\\javafx.graphics.jar",
+    "d:\\javafx\\javafx-sdk-22.0.2\\lib\\javafx.media.jar",
+    "d:\\javafx\\javafx-sdk-22.0.2\\lib\\javafx.swing.jar",
+    "d:\\javafx\\javafx-sdk-22.0.2\\lib\\javafx.web.jar",
+    "d:\\javafx\\javafx-sdk-22.0.2\\lib\\javafx-swt.jar"
+  ],
+  "files.watcherExclude": {
+    "**/target": true
+  }
+}
